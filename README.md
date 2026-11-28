@@ -30,7 +30,7 @@ Todas las cifras son fórmulas visibles, sin valores fijos; los supuestos están
 
 Costo horario resultante del router CNC: ≈ $232/h (máquina propia). *Valores ilustrativos, no son cotizaciones.*
 
-Relacionado: [carbon-spoiler-mold-cam](https://github.com/mmartel86/carbon-spoiler-mold-cam) (de dónde salen las horas de CNC) y
+Relacionado: [carbon-spoiler-mold](https://github.com/mmartel86/carbon-spoiler-mold) (de dónde salen las horas de CNC) y
 [cnc-plasma-5x10](https://github.com/mmartel86/cnc-plasma-5x10) (costeo de una máquina completa con precios verificados).
 
 `scripts/generar_plantilla.py` regenera el archivo con openpyxl.
